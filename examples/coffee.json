@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-11-24T15:00:00+08:00",
+  "options": [
+    {
+      "name": "冷萃 A：200ml 单瓶",
+      "comparison_group": "同类无糖冷萃",
+      "amount": "200", "unit": "ml", "packs": 1,
+      "price": "19.90", "direct_discount": "0", "shipping": "0",
+      "coupons": [
+        {"name": "满20减5", "kind": "cash", "min_spend": "20", "amount": "5", "eligible": true, "end": "2026-11-26"},
+        {"name": "过期券", "kind": "cash", "min_spend": "0", "amount": "10", "eligible": true, "end": "2026-11-23"}
+      ]
+    },
+    {
+      "name": "冷萃 B：0.5L 单瓶",
+      "comparison_group": "同类无糖冷萃",
+      "amount": "0.5", "unit": "l", "packs": 1,
+      "price": "35.00", "direct_discount": "2.00", "shipping": "5.00",
+      "coupons": [
+        {"name": "满30减8", "kind": "cash", "min_spend": "30", "amount": "8", "eligible": true},
+        {"name": "九折最多省5", "kind": "rate", "min_spend": "0", "pay_rate": "0.9", "max_discount": "5", "eligible": true}
+      ]
+    },
+    {
+      "name": "冷萃 C：250ml 两瓶",
+      "comparison_group": "同类无糖冷萃",
+      "amount": "250", "unit": "ml", "packs": 2,
+      "price": "18.00", "direct_discount": "0", "shipping": "0",
+      "coupons": [
+        {"name": "满30减5", "kind": "cash", "min_spend": "30", "amount": "5", "eligible": true},
+        {"name": "限新客券", "kind": "cash", "min_spend": "0", "amount": "12", "eligible": false}
+      ]
+    }
+  ]
+}
